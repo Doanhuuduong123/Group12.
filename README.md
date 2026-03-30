@@ -3,8 +3,8 @@ Bài tập lớn cuối kỳ môn Lập trình Java - Lớp 25CNTT3
 
 👥 Thông tin nhóm (Team Members)
 STT	Họ và Tên	Mã Sinh Viên	Vai trò / Nhiệm vụ	Link GitHub Cá Nhân
-1	Đoàn Hữu Dương (Nhóm trưởng)	[Điền MSV của bạn]	Code Controller, GUI, File I/O	GitHub
-2	[Tên thành viên 2]	25CNTT...	Code Model, Test, Báo cáo	GitHub
+1	Đoàn Hữu Dương 	25CNTT3 [3120225034]	Code Controller, GUI, File I/O	GitHub
+2		25CNTT...	Code Model, Test, Báo cáo	GitHub
 3	[Tên thành viên 3]	25CNTT...	Vẽ Use-case, Sound Utils	GitHub
 📝 Giới thiệu dự án (Description)
 Dự án xây dựng trò chơi Rắn săn mồi (Snake Game) phiên bản nâng cấp với các thử thách về vật cản.
